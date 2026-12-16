@@ -1,0 +1,31 @@
+"""
+ #LADDER IF ELSE
+
+mark= int(input("enter your mark"))
+
+if mark>=90 and mark<=100:
+    print("grade A")
+elif mark>=80 and mark<90:
+    print("grade B")
+elif mark>=70 and mark<80:
+    print("grade C")
+elif mark>=60 and mark<70:
+    print("grade D")"""
+
+ #NESTED IF ELSE
+
+score1= float(int(input("enter your score")))
+
+if score1>= 6.5:
+    print("Congrats level 1 completed")
+
+score2= float(int(input("enter your score")))
+
+if score2>= 9.5:
+        print("Selected")
+        
+    else: 
+        print("Rejected")
+
+else:
+    ("level 1 rejected")
