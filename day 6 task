@@ -1,0 +1,20 @@
+#1   1   2  3   3  5  4  7  5  9  6  11  7   13 ... < 50
+
+'''count = 1
+count2 = 1
+
+while count2 < 50:
+    print(count,' ',count2,' ',end=' ')
+    count+=1
+    count2+=2'''
+
+
+#1, 11, 111, 1111, 11111
+
+result = 1
+count = 1
+
+while result <= 111111:
+    print( result, end=" " ) 
+    result=result + (10**count) 
+    count +=1
