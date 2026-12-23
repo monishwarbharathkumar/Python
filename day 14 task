@@ -1,0 +1,29 @@
+Example 1
+  Event planning and per production is class and execution and doing event is object
+
+  class eventtemplate:
+
+    def getdetails(self):
+        self.event_type= input("enter type of event") 
+        self.total_crowd=int(input("enter expected crowd") )
+        self.event_budget=int( input("enter the event budget cost") )
+
+    def displaydetails(self):
+        print(" Event type ", self.event_type, " Crowd ", self.total_crowd, " Budget ", self.event_budget)
+
+event1=eventtemplate() 
+event2=eventtemplate()
+
+event1.getdetails()
+event2.getdetails()
+
+event1.displaydetails()
+event2.displaydetails()
+
+  Example 2
+          Edit plan is class and editing and video is object
+
+  Example 3
+          plan for building is class and constructing is object
+          
+   
