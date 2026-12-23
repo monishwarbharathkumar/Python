@@ -1,0 +1,45 @@
+# No parameter, no return value
+
+def odd_even():
+    n = int(input("Enter a number: "))
+    if n % 2 == 0:
+        print(n, "is Even")
+    else:
+        print(n, "is Odd")
+
+odd_even()
+
+# With parameter, no return value
+
+def odd_even(n):
+    if n % 2 == 0:
+        print(n, "is Even")
+    else:
+        print(n, "is Odd")
+
+num = int(input("Enter a number: "))
+odd_even(num)
+
+# 3. No parameter, with return value
+
+def odd_even():
+    n = int(input("Enter a number: "))
+    if n % 2 == 0:
+        return f"{n} is Even"
+    else:
+        return f"{n} is Odd"
+
+result = odd_even()
+print(result)
+
+# 4. With parameter, with return value
+
+def odd_even(n):
+    if n % 2 == 0:
+        return f"{n} is Even"
+    else:
+        return f"{n} is Odd"
+
+num = int(input("Enter a number: "))
+result = odd_even(num)
+print(result)
